@@ -4,7 +4,7 @@
     "id": "admg-101.server-devtools-1",
     "type": "server-listing",
     "title": "Developer Tools test",
-    "summary": "Emerald Expansion build 46 with the Developer Tools mod: debug menus, sprite visualizer and quickstart. Saves here are for testing only.",
+    "summary": "Emerald Expansion build 47 with the Developer Tools mod: debug menus, sprite visualizer and quickstart. Saves here are for testing only.",
     "categories": [
       "multiplayer"
     ]
@@ -16,7 +16,7 @@
     "servers": [
       {
         "id": "devtools-1",
-        "keySha256": "579eef83cec9d316b7507d7488825877eaf77302d5db90fbc329af8d23fa43b5"
+        "keySha256": "5d21696b8456380981b63516fa9a35f2216e9f523e7eced069a4c497eb772912"
       }
     ]
   }
