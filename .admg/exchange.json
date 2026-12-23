@@ -17,6 +17,11 @@
       {
         "id": "devtools-1",
         "keySha256": "5d21696b8456380981b63516fa9a35f2216e9f523e7eced069a4c497eb772912"
+      },
+      {
+        "id": "devtools-kanto",
+        "name": "Developer Tools test: Kanto",
+        "keySha256": "874f5f7f200f90ec183f7938a84eb96479f9a4707f48e98636577ca5b24d0fdb"
       }
     ]
   }
